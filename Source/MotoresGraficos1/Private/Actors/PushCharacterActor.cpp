@@ -38,7 +38,7 @@ void APushCharacterActor::BeginOverlap(UPrimitiveComponent* OverLappepComponent,
 	int32 OtherBodyIndex, bool bFromSweep, const FHitResult&
 	SweepResults)
 {
-	GEngine->AddOnScreenDebugMessage(-1, 10.0f, FColor::Green, TEXT("HA ENTRADO UN PAWN"));
+	//GEngine->AddOnScreenDebugMessage(-1, 10.0f, FColor::Green, TEXT("HA ENTRADO UN PAWN"));
 
 	ACharacter* Character = Cast<ACharacter>(OtherActor);
 	if (!IsValid(Character)) return;
@@ -50,7 +50,7 @@ void APushCharacterActor::EndOverlap(UPrimitiveComponent* OverLappepComponent,
 	AActor* OtherActor, UPrimitiveComponent* OtherComponent,
 	int32 OtherBodyIndex)
 {
-	GEngine->AddOnScreenDebugMessage(-1, 10.0f, FColor::Red, TEXT("HA SALIDO UN PAWN"));
+	//GEngine->AddOnScreenDebugMessage(-1, 10.0f, FColor::Red, TEXT("HA SALIDO UN PAWN"));
 }
 
 

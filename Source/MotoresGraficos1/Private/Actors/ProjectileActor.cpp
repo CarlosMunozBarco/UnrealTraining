@@ -69,7 +69,7 @@ void AProjectileActor::BeginPlay()
 
 void AProjectileActor::OnHit(UPrimitiveComponent* HitComponent, AActor* OtherActor, UPrimitiveComponent* OtherComponent, FVector NormalImpulse, const FHitResult& Hit)
 {
-	GEngine->AddOnScreenDebugMessage(-1, 10.0f, FColor::Orange, FString::Printf(TEXT("OtherAcTOR: %s"), *OtherActor->GetName()));
+	//GEngine->AddOnScreenDebugMessage(-1, 10.0f, FColor::Orange, FString::Printf(TEXT("OtherAcTOR: %s"), *OtherActor->GetName()));
 	Destroy();
 }
 

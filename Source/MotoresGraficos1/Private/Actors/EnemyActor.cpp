@@ -30,8 +30,8 @@ float AEnemyActor::TakeDamage(float DamageAmount, FDamageEvent const& DamageEven
 
 	Health -= ActualDamage;
 
-	GEngine->AddOnScreenDebugMessage(-1, 3.0f, FColor::Red,
-		FString::Printf(TEXT("%s vida: %.0f"), *GetName(), Health));
+	//GEngine->AddOnScreenDebugMessage(-1, 3.0f, FColor::Red,
+	//	FString::Printf(TEXT("%s vida: %.0f"), *GetName(), Health));
 
 	if (Health <= 0.0f)
 	{

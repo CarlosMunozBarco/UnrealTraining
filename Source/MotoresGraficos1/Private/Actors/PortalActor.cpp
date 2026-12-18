@@ -36,9 +36,18 @@ void APortalActor::BeginOverlap(UPrimitiveComponent* OverlappedComponent, AActor
 	UPrimitiveComponent* OtherComponent, int32 OtherBodyIndex, bool bFromSweep,
 	const FHitResult& SweepResult)
 {
+
+	//GEngine->AddOnScreenDebugMessage(-1, 3.0f, FColor::Cyan,
+	//	FString::Printf(TEXT("Portal: overlap con %s"), *GetNameSafe(OtherActor)));
+
 	ACharacter* Character = Cast<ACharacter>(OtherActor);
 	if (!IsValid(Character) || !IsValid(Destination)) return;
 
 	Character->TeleportTo(Destination->GetActorLocation(), Destination->GetActorRotation());
+
+	const bool bTeleported = Character->TeleportTo(Destination->GetActorLocation(), Destination->GetActorRotation());
+
+	//GEngine->AddOnScreenDebugMessage(-1, 3.0f, bTeleported ? FColor::Green : FColor::Red,
+	//	bTeleported ? TEXT("Portal: teletransporte OK") : TEXT("Portal: TeleportTo ha fallado"));
 }
 

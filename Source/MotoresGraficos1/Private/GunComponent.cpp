@@ -26,8 +26,8 @@ void UGunComponent::Fire(USceneComponent* FirePosComponent)
 	{
 		if (OutHit.bBlockingHit)
 		{
-			GEngine->AddOnScreenDebugMessage(-1, 10.0f, FColor::Orange, FString::Printf(TEXT("Hitting Actor: %s, Impact Point: %s, Impact Normal: %s"),
-				*OutHit.GetActor()->GetName(), *OutHit.ImpactPoint.ToString(), *OutHit.ImpactNormal.ToString()));
+			//GEngine->AddOnScreenDebugMessage(-1, 10.0f, FColor::Orange, FString::Printf(TEXT("Hitting Actor: %s, Impact Point: %s, Impact Normal: %s"),
+			//	*OutHit.GetActor()->GetName(), *OutHit.ImpactPoint.ToString(), *OutHit.ImpactNormal.ToString()));
 
 			UGameplayStatics::ApplyDamage(OutHit.GetActor(), Damage, nullptr, GetOwner(), UDamageType::StaticClass());
 		}

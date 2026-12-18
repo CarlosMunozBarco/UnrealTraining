@@ -157,9 +157,6 @@ void APlayerCharacter::Interact()
 		AActor* HitActor = HitResult.GetActor();
 		if (!IsValid(HitActor)) return;
 
-		GEngine->AddOnScreenDebugMessage(-1, 3.0f, FColor::Yellow,
-			FString::Printf(TEXT("Interact golpea: %s"), *HitActor->GetName()));
-
 		if (HitActor->GetClass()->ImplementsInterface(UInteractuable::StaticClass()))
 		{
 			IInteractuable::Execute_Interact(HitActor, this);
